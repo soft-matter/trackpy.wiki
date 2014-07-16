@@ -31,11 +31,13 @@ Conda downloads and installs ready-to-use packages specific to whatever operatin
 
 To upgrade to the latest released version of a project try:
 
-    conda update name_of_project
+    !conda update name_of_project
 
 and, if that fails,
 
-    pip install --upgrade name_of_project
+    !pip install --upgrade name_of_project
+
+Again, the exclamations points are only necessary if you run these commands from Python. If you are working from a Command Prompt (Terminal), omit them.
 
 ## How do get updates before they are released? (And why would I want to?)
 
@@ -45,13 +47,13 @@ If you want the latest draft (a.k.a. "development version" or "master") you'll n
 
 A typical command looks like:
 
-    pip install --upgrade http://github.com/organization_or_user_name/project_name/zipball/master
+    !pip install --upgrade http://github.com/organization_or_user_name/project_name/zipball/master
 
 And here are some examples.
 
-    pip install --upgrade http://github.com/matplotlib/matplotlib/zipball/master
-    pip install --upgrade http://github.com/soft-matter/trackpy/zipball/master
+    !pip install --upgrade http://github.com/matplotlib/matplotlib/zipball/master
+    !pip install --upgrade http://github.com/soft-matter/trackpy/zipball/master
 
 For more advanced users, if you intend to edit the source code yourself, you should use a command like:
 
-    pip install -e git+https://github.com/soft-matter/trackpy.git
+    !pip install -e git+https://github.com/soft-matter/trackpy.git
