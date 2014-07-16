@@ -21,7 +21,7 @@ Incidentally, the exclamation points at the front of each line tell IPython to s
 
 ## What is conda, and what is pip?
 
-PyPI, the Python Package Index, is a collection of every mainstream Python package. The `pip` command connects to PyPI online, finds the package by name, downloads the source code, and tries to install it.
+PyPI, the [Python Package Index](pypi.python.org/), is a collection of every public Python package. The `pip` command connects to PyPI online, finds the package by name, downloads the source code, and tries to install it.
 
 The conda project aims to make installation faster and more reliable by downloading and installing ready-to-use packages specific to whatever operating system you are using. (In technical terms, these are *precompiled binaries*.) Not every package is available through conda yet, but it's always worth trying `conda` first.
 
