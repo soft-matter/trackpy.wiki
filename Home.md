@@ -1,3 +1,3 @@
 Welcome to the trackpy wiki!
 
-[Guide to Installing Python and Python Packages]
+[[Guide to Installing Python and Python Packages]]
