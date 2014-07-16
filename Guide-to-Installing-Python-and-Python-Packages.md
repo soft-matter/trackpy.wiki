@@ -25,7 +25,7 @@ PyPI, the [Python Package Index](pypi.python.org/), is a collection of every pub
 
 The conda project aims to make installation faster and more reliable than pip. It is maintained by the same people who distribute the Anaconda installer.
 
-Conda downloads and installs ready-to-use packages specific to whatever operating system you are using. (In technical terms, these are *precompiled binaries*.) Not every package is available through conda yet, but it's always worth trying `conda` first. It's always faster than `pip`, and it's less likely to be tripped up.
+Conda downloads and installs ready-to-use packages specific to whatever operating system you are using. (In technical terms, these are *precompiled binaries*.) Not every package is available through conda yet, but it's always worth trying `conda` first. It's always faster than `pip`, it's more user-friendly, and it's much less error-prone.
 
 ## How do I upgrade?
 
