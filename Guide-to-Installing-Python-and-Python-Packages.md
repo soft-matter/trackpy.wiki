@@ -23,7 +23,9 @@ Incidentally, the exclamation points at the front of each line tell IPython to s
 
 PyPI, the [Python Package Index](pypi.python.org/), is a collection of every public Python package. The `pip` command connects to PyPI online, finds the package by name, downloads the source code, and tries to install it.
 
-The conda project aims to make installation faster and more reliable by downloading and installing ready-to-use packages specific to whatever operating system you are using. (In technical terms, these are *precompiled binaries*.) Not every package is available through conda yet, but it's always worth trying `conda` first.
+The conda project aims to make installation faster and more reliable than pip. It is maintained by the same people who distribute the Anaconda installer.
+
+Conda downloads and installs ready-to-use packages specific to whatever operating system you are using. (In technical terms, these are *precompiled binaries*.) Not every package is available through conda yet, but it's always worth trying `conda` first. It's always faster than `pip`, and it's less likely to be tripped up.
 
 ## How do I upgrade?
 
