@@ -1,0 +1,49 @@
+## Quick Guide
+
+1. Download [Anaconda](https://store.continuum.io/cshop/anaconda/), a free installer for that includes all the common scientific packages. It installs like any other program on Windows, OSX, or Linux.
+2. Double-click "IPython Notebook." You're done!
+
+If you need any special packages not included in Anaconda -- including, for example, trackpy -- open up an IPython notebook. First try:
+
+    !conda install name_of_package
+
+If that fails, instead type:
+
+    !pip install name_of_package
+
+As always in an IPython notebook, press hold down Shift and press Enter to execute the command.
+
+Incidentally, the exclamation points at the front of each line tell IPython to send those commands directly to the computer -- not to Python itself. You can run those commands outside IPython in a Command Prompt (Windows) or Terminal (Mac). If you do, you must omit the exclamation mark.
+
+## What is conda, and what is pip?
+
+PyPI, the Python Package Index, is a collection of every mainstream Python package. The `pip` command connects to PyPI online, finds the package by name, downloads the source code, and tries to install it.
+
+The conda project aims to make installation faster and more reliable by downloading and installing ready-to-use packages specific to whatever operating system you are using. (In technical terms, these are *precompiled binaries*.) Not every package is available through conda yet, but it's always worth trying `conda` first.
+
+## How do I upgrade?
+
+To upgrade to the latest released version of a project try:
+
+    conda update name_of_project
+
+and, if that fails,
+
+    pip install --upgrade name_of_project
+
+## How do I upgrade to the development (bleeding-edge, not yet released) version? (And why would I want to?)
+
+Sometimes you may want a feature that hasn't been released yet. In that case, you'll need to direct pip to get a specific version of the code, usually from a website like github where projects keep their source code. (As a rule, conda will not keep recipes for building unreleased code, so that can't help in this case.)
+
+A typical command looks like:
+
+    pip install --upgrade http://github.com/organization_or_user_name/project_name/zipball/master
+
+And here are some examples.
+
+    pip install --upgrade http://github.com/matplotlib/matplotlib/zipball/master
+    pip install --upgrade http://github.com/soft-matter/trackpy/zipball/master
+
+For more advanced users, if you intend to edit the source code yourself, you should use a command like:
+
+    pip install -e git+https://github.com/soft-matter/trackpy.git
