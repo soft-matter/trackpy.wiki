@@ -5,7 +5,7 @@
 1. Download [Anaconda](https://store.continuum.io/cshop/anaconda/), a free installer for that includes Python and all the common scientific packages. It installs like any other program on Windows, OSX, or Linux.
 2. Double-click "IPython Notebook." You're up and running!
 
-### Installing more packages
+### Installing Special Packages
 
 If you need any special packages not included in Anaconda -- including, for example, trackpy -- open up an IPython notebook. First try:
 
