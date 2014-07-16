@@ -37,9 +37,9 @@ and, if that fails,
 
     pip install --upgrade name_of_project
 
-## How do I upgrade to the development (bleeding-edge, not yet released) version? (And why would I want to?)
+## How do get updates before they are released? (And why would I want to?)
 
-Sometimes you may want a feature that hasn't been released yet. In that case, you'll need to direct pip to get a specific version of the code, usually from a website like github where projects keep their source code. (As a rule, conda will not keep recipes for building unreleased code, so that can't help in this case.)
+Sometimes you may want a feature that hasn't been released yet, that are only in the "development version" of the code. In that case, you'll need to tell pip to get a specific version of the code, usually from a website like github where projects keep their source code. (As a rule, conda will not keep recipes for building unreleased code, so that can't help in this case.)
 
 A typical command looks like:
 
