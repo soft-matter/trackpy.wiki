@@ -39,7 +39,9 @@ and, if that fails,
 
 ## How do get updates before they are released? (And why would I want to?)
 
-Sometimes you may want a feature that hasn't been released yet, that are only in the "development version" of the code. In that case, you'll need to tell pip to get a specific version of the code, usually from a website like github where projects keep their source code. (As a rule, conda will not keep recipes for building unreleased code, so that can't help in this case.)
+Sometimes you may want a feature that hasn't been released yet. Some projects wait many months between official releases, and so you might decide to work with the very latest draft of their code. It's not as guaranteed to be stable, but most projects have safeguards and tests to avoid breaking their code at any point.
+
+If you want the latest draft (a.k.a. "development version" or "master") you'll need to tell pip to get that specific version of the code, usually from a website like github where projects keep their source code. (Generally, conda does not keep recipes for building unreleased code, so it can't help in this case.)
 
 A typical command looks like:
 
