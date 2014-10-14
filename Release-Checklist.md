@@ -4,7 +4,7 @@ PIMS and trackpy are pure Python packages, so building them on all platforms is 
 
 A little context: PIMS and trackpy have not always been pure Python. For a time, trackpy used C extensions to do stuff that is now handled by scipy. Recently, PIMS contained tifffile.py with associated C extensions, but now [tifffile is a stand-alone package on PyPI](https://pypi.python.org/pypi/tifffile) and we have built [conda packages for every version of python and numpy on every architecture](https://binstar.org/soft-matter/tifffile).
 
-Thus, releasing PIMS and trackpy is simpler than it used to be. If C extension are ever reintroduced into PIMS or trackpy, the Windows and Linux builds can be handled the same way we handled them for tifffile: [use Travis and Microsoft's "appveyor" to upload to binstar](https://github.com/danielballan/python-appveyor-conda-example).
+Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions are ever reintroduced into PIMS or trackpy, the Windows and Linux builds can be handled the same way we handled them for tifffile: [use Travis and Microsoft's "appveyor" to upload to binstar](https://github.com/danielballan/python-appveyor-conda-example).
 
 # Checklist
 
