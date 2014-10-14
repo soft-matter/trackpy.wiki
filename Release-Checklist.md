@@ -37,6 +37,10 @@ Thus, releasing PIMS and trackpy is simpler than it used to be.
 
   etc.
 
+* Make versions of these builds for every platform. (This only work with pure Python packages. If C extensions are ever reintroduced, we will need to build them separately on systems that are actually running the respective platforms.)
+
+  `conda convert name-of-archived-binary-file --platform all`
+
 * Upload the conda builds to the binstar.org/soft-matter
 
    `binstar upload name-of-archived-binary-file -u soft-matter`
