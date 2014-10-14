@@ -1,6 +1,6 @@
 # The Situation
 
-PIMS and trackpy are pure Python packages, so building them on all platforms is straightforward. No matter which platform you happen to be working on, you can upload the source to PyPI and even build conda packages for all five architectures (win-32, win-64, osx-64, linux-32, linux-64). You can upload the these packages to [binstar.org/soft-matter](https://binstar.org/soft-matter) where the command `conda install -c soft-matter ...` will find it.
+PIMS and trackpy are pure Python packages, so building them on all platforms is straightforward. No matter which platform you happen to be working on, you can upload the source to PyPI and even build conda packages for all five architectures (win-32, win-64, osx-64, linux-32, linux-64). You can upload the these packages to [binstar.org/soft-matter](https://binstar.org/soft-matter) where the command `conda install -c soft-matter ...` will find them.
 
 A little context: PIMS and trackpy have not always been pure Python. For a time, trackpy used C extensions to do stuff that is now handled by scipy. Recently, PIMS contained tifffile.py with associated C extensions, but now [tifffile is a stand-alone package on PyPI](https://pypi.python.org/pypi/tifffile) and we have built [conda packages for every version of python and numpy on every architecture](https://binstar.org/soft-matter/tifffile).
 
