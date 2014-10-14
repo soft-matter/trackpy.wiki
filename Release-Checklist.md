@@ -25,7 +25,7 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
 * Upload the source distribution, compressed as zip and as tarball.
 
-  `python setup.py sdist upload --formats=zip,gztar`
+  `python setup.py sdist upload`
 
 * Update the conda recipe. You will need to change the `source` block in `meta.yml` and possibly the `requirements` block as well.
 
