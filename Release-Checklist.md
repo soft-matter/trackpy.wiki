@@ -31,11 +31,13 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
 * Create conda builds for various versions of python and numpy.
   
-  `conda build . --python=2.7 --numpy=1.8`
+  `conda build . --python=2.7`
 
-  `conda build . --python=3.4 --numpy=3.3`
+  `conda build . --python=3.4`
 
   etc.
+
+  N.B. If the `meta.yaml` file allows any version of numpy, you must make separate builds for each version (e.g., `--numpy=1.8`). But if that file specifies `numpy >=1.7`, one build will suffice for all versions of numpy.
 
 * Make versions of these builds for every platform. (This only works with pure Python packages. If C extensions are ever reintroduced, we will need to build them separately on systems that are actually running the respective platforms.)
 
