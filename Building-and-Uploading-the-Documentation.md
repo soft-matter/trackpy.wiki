@@ -1,4 +1,4 @@
-The documentation required trackpy and trackpy-examples. The repos are expected to be "next" to each other, in the same directory.
+The documentation requires trackpy and trackpy-examples. The repos are expected to be next to each other, stored in the same directory.
 
 ## Building the docs
 
