@@ -1,0 +1,16 @@
+The documentation required trackpy and trackpy-examples. The repos are expected to be "next" to each other, in the same directory.
+
+## Building the docs
+
+From the directory `trackpy/doc`,
+
+    `make notebooks`
+    `make html`
+
+## Uploading the docs
+
+You can upload from any branch. Make sure that branch is clean (nothing uncommitted). Then, from the directory `trackpy/doc`,
+
+    `make gh-pages`
+
+This will delete the files built by the commands above, and it will leave you in the branch called `gh-pages`.
