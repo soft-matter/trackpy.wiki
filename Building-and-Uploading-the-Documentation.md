@@ -1,5 +1,9 @@
 The documentation requires trackpy and trackpy-examples. The repos are expected to be next to each other, stored in the same directory.
 
+## Requirements
+
+    pip install sphinx_bootstrap_theme
+
 ## Building the docs
 
 From the directory `trackpy/doc`,
