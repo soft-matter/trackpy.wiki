@@ -8,6 +8,7 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
 # Checklist
 
+* **Remember to set up versioned sphinx docs before the next release!**
 * Make sure all issues tagged with the release's milestone are closed or moved to a future milestone.
 * Make sure dependencies listed in `setup.py` are up to date, including their minimum versions.
 * Tag a release candidate like `git tag v0.0.0rc1`.
