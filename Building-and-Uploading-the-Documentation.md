@@ -6,6 +6,10 @@ The documentation requires trackpy and trackpy-examples. The repos are expected 
 
 ## Building the docs
 
+The first time only, you must create a branch called `gh-pages`.
+
+    git checkout -b gh-pages
+
 From the directory `trackpy/doc`,
 
     make notebooks
