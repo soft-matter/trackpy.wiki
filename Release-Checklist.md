@@ -49,3 +49,7 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
    `binstar upload name-of-archived-binary-file -u soft-matter`
 
 * If all reports are positive, repeat, tagging an actual release.
+
+* A Zenodo DOI will automatically be generated. Find the record page to obtain the new DOI. Then:
+** Add an entry to the table of citations in `doc/introduction.rst`.
+** Update the image and the link of the DOI badge at the top of the README.
