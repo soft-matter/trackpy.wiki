@@ -24,6 +24,8 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
   `pip setup.py register`
 
+* Install pypandoc, which renders the README.
+
 * Upload the source distribution, compressed as zip and as tarball.
 
   `python setup.py sdist upload`
@@ -38,7 +40,7 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
   etc.
 
-  N.B. If the `meta.yaml` file allows any version of numpy, you must make separate builds for each version (e.g., `--numpy=1.8`). But if that file specifies `numpy >=1.7`, one build will suffice for all versions of numpy.
+  N.B. If the `meta.yaml` specifies `numpy=x.x`, a separate build will be made for each (recent) major release on numpy.
 
 * Make versions of these builds for every platform. (This only works with pure Python packages. If C extensions are ever reintroduced, we will need to build them separately on systems that are actually running the respective platforms.)
 
