@@ -16,6 +16,8 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
   `git push upstream --tags`
 
+* Install pypandoc, which renders the README.
+
 * Reinstall trackpy locally to ensure that the version number is updated by versioneer.
 
   `python setup.py develop`
@@ -23,8 +25,6 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 * Register the new version on PyPI. (This is not always necessary.)
 
   `pip setup.py register`
-
-* Install pypandoc, which renders the README.
 
 * Use [twine](http://python-packaging-user-guide.readthedocs.org/en/latest/distributing/#uploading-your-project-to-pypi) to upload the source distribution, compressed as zip and as tarball.
 
