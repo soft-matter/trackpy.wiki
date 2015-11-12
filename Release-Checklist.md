@@ -26,9 +26,11 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
 * Install pypandoc, which renders the README.
 
-* Upload the source distribution, compressed as zip and as tarball.
+* Use [twine](http://python-packaging-user-guide.readthedocs.org/en/latest/distributing/#uploading-your-project-to-pypi) to upload the source distribution, compressed as zip and as tarball.
 
-  `python setup.py sdist upload`
+  `twine upload dist/*`
+
+   (deprecated) `python setup.py sdist upload`
 
 * Update the conda recipe. You will need to change the `source` block in `meta.yml` and possibly the `requirements` block as well.
 
