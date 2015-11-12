@@ -60,6 +60,8 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
 * If all reports are positive, repeat, tagging an actual release.
 
+* Draft and publish the release on GitHub.
+
 * A Zenodo DOI will automatically be generated. Find the record page to obtain the new DOI.
 
 * Add the new DOI and record page to the table of citations in `doc/introduction.rst`.
