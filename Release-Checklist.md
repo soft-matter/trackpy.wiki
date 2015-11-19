@@ -58,6 +58,8 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
    `binstar upload name-of-archived-binary-file -u soft-matter`
 
+* **Confirm that Zenodo integration is switched on.**
+
 * If all reports are positive, repeat, tagging an actual release.
 
 * Draft and publish the release on GitHub.
