@@ -7,8 +7,7 @@ A little context: PIMS and trackpy have not always been pure Python. For a time,
 Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions are ever reintroduced into PIMS or trackpy, the Windows and Linux builds can be handled the same way we handled them for tifffile: [use Travis and Microsoft's "appveyor" to upload to binstar](https://github.com/danielballan/python-appveyor-conda-example).
 
 # Checklist
-
-* **Remember to set up versioned sphinx docs before the next release!**
+**Figure out how to generate the Zenodo tag before tagging the release, so that it can go into the doc repo and pypi readme**
 * Make sure all issues tagged with the release's milestone are closed or moved to a future milestone.
 * Make sure dependencies listed in `setup.py` are up to date, including their minimum versions.
 * Tag a release candidate like `git tag v0.0.0rc1`.
@@ -59,6 +58,8 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
    `binstar upload name-of-archived-binary-file -u soft-matter`
 
 * **Confirm that Zenodo integration is switched on.**
+
+* Check if Travis has put the docs under the correct tag name on the [doc repo](https://github.com/soft-matter/soft-matter.github.io/tree/master/trackpy) and update the redirect in the [stable docs](https://github.com/soft-matter/soft-matter.github.io/blob/master/trackpy/stable/index.html)
 
 * If all reports are positive, repeat, tagging an actual release.
 
