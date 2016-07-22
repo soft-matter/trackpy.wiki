@@ -7,9 +7,10 @@ A little context: PIMS and trackpy have not always been pure Python. For a time,
 Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions are ever reintroduced into PIMS or trackpy, the Windows and Linux builds can be handled the same way we handled them for tifffile: [use Travis and Microsoft's "appveyor" to upload to binstar](https://github.com/danielballan/python-appveyor-conda-example).
 
 # Checklist
-**Figure out how to generate the Zenodo tag before tagging the release, so that it can go into the doc repo and pypi readme**
 * Make sure all issues tagged with the release's milestone are closed or moved to a future milestone.
 * Make sure dependencies listed in `setup.py` are up to date, including their minimum versions.
+* Reserve a DOI on zenodo.org
+* Only before the actual release: add the new DOI and record page to the table of citations in `doc/introduction.rst` and update the image and the link of the DOI badge at the top of the README (like [this PR](https://github.com/soft-matter/trackpy/pull/375)).
 * Tag a release candidate like `git tag v0.0.0rc1`.
 * Push the tags to the `soft-matter/trackpy` repo.
 
@@ -57,16 +58,12 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
    `binstar upload name-of-archived-binary-file -u soft-matter`
 
-* **Confirm that Zenodo integration is switched on.**
-
-* Check if Travis has put the docs under the correct tag name on the [doc repo](https://github.com/soft-matter/soft-matter.github.io/tree/master/trackpy) and update the redirect in the [stable docs](https://github.com/soft-matter/soft-matter.github.io/blob/master/trackpy/stable/index.html)
-
 * If all reports are positive, repeat, tagging an actual release.
 
-* Draft and publish the release on GitHub.
+* Check the version of the `dev` docs [here](http://soft-matter.github.io/trackpy/dev/)
 
-* A Zenodo DOI will automatically be generated. Find the record page to obtain the new DOI.
+* Manually make some change on the docs repo: force-pull the docs repository (`git fetch --all`, `git reset --hard origin/master`), then copy over the `dev` docs to a new version folder (e.g. `v0.3.1`) and finally, edit the redirect of the `stable` docs.
 
-* Add the new DOI and record page to the table of citations in `doc/introduction.rst`.
+* Draft and publish the release on GitHub, linking to the whatsnew page in the docs (something like http://soft-matter.github.io/trackpy/v0.3.1/whatsnew.html)
 
-* Update the image and the link of the DOI badge at the top of the README.
+* Manually fill out the Zenodo entry, using the previous one as example. Upload the sdist and publish.
