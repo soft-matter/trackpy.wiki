@@ -22,21 +22,19 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
   `python setup.py develop`
 
-* Register the new version on PyPI. (This is not always necessary.)
-
-  `pip setup.py register` (insecure)
-
-  OR, use the [form on the PyPI website](https://pypi.python.org/pypi?%3Aaction=register_form) (Recommended and secure).
-
 * Build the source distribution packages
 
   `python setup.py sdist --formats=gztar,zip`
 
-* Use [twine](http://python-packaging-user-guide.readthedocs.org/en/latest/distributing/#uploading-your-project-to-pypi) to upload the source distribution, compressed as zip and as tarball.
+* Install [twine](https://github.com/pypa/twine) to register and upload the source distribution to Pypi
+
+* Register the new version on PyPI
+
+  `twine register dist/the_precise_name_of_your_release.tar.gz` (insecure)
+
+* Upload the source distribution, compressed as zip and as tarball.
 
   `twine upload dist/*`
-
-   (deprecated) `python setup.py sdist upload`
 
 * Update the conda recipe. You will need to change the `source` block in `meta.yml` and possibly the `requirements` block as well.
 
