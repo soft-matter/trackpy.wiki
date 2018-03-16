@@ -50,4 +50,20 @@ The following does NOT get the latest version: `conda install -c soft-matter tra
 
 To create a separate python development environment for trackpy, type `conda create --name py36 python=3.6`. This creates an environment named "py36" that runs python 3.6.
 
-To activate the new environment, type: `source activate py36` then type `jupyter notebook` and copy the 
+To activate the new environment, type: `source activate py36` then type `jupyter notebook` to start working on your code.
+
+# DOWNLOAD THE TRACKPY EXAMPLE CODE FROM GITHUB
+
+### 1. INSTALL THE GIT STUFF
+
+`sudo apt-get install git git-core`
+
+Ref: https://www.cyberciti.biz/faq/debian-ubunut-linux-download-a-git-repository/
+
+### 2. INSTALL THE TRACKPY EXAMPLE CODE
+
+The following will download all the trackpy example into its own folder named "trackpy-examples", so navigate to the location where you want this folder and type the following. I typed `cd ~` to go to my home folder and ran the command from that location.
+
+`git clone https://github.com/soft-matter/trackpy-examples.git`
+
+The full array of example code should now be viewable inside Jupyter Notebook (to refresh the folder contents, there is a refresh button inside the notebook).
