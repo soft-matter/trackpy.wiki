@@ -1,0 +1,53 @@
+**2018-03-17**
+
+WSL, or Windows Subsystem for Linux, enables us to use Linux (no GUI, various distros) right inside Windows 10. To set this up is a really simple process: Enable WSL then go to the Windows App Store and click "Install". Here are the steps:
+
+### 1. ENABLE WSL
+Open PowerShell as Administrator and run:
+
+`Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+
+Ref: https://docs.microsoft.com/en-us/windows/wsl/install-win10
+
+### 2. INSTALL LINUX
+Go to the Windows 10 App Store and search "Debian" (or other distro, but Debian is used in these notes). Click "Install" and wait a minute for it to install. (You do of course need an account to use the App Store).
+
+### 3. RUN LINUX
+Press the Windows key on your keyboard and type "Debian" and run it. You should now be running the bash shell and can type commands. At the command prompt, enter a username and password (twice). That's it. Done. From now on, it literally takes a couple of seconds to run Linux and get the bash command line inside Windows 10!!!
+
+### 4. UPDATE LINUX
+To update your system with the latest stuff, type:
+
+`sudo apt-get update`
+
+### 5. INSTALL BZIP2
+This required for unzipping stuff (my install required the apt-get update (above)). 
+
+`sudo apt-get install bzip2`
+
+### 6. DOWNLOAD AND INSTALL ANACONDA
+Downloaded Anaconda for Linux (> 500 MB) to Win10 downloads folder then..... 
+
+bash /mnt/c/Users/robwa/Downloads/Anaconda3-5.1.0-Linux-x86_64.sh
+
+During the Anaconda install, you will be asked about installing Visual Studio Code (VSC). This take ages and adds piles of stuff. I don't think VSC is necessary if you are using `jupyter notebook` (see below) and wish I had not installed it :-(
+
+### 7. RESTART DEBIAN TO SET ALL PATHS AND WHATEVER ELSE
+
+Type `exit` in the bash shell to close and exit your Linux system. Then restart Debian and log in.
+
+### 8. INSTALL PIMS
+
+Type `pip install pims`    (or should this be `sudo pip install pims`?)
+
+### 9. INSTALL THE LATEST TRACKPY (TRACKPY 0.3.3 CAN USE PYTHON 3.6)
+
+To get the latest trackpy, use `conda install -c conda-forge trackpy`
+
+The following does NOT get the latest version: `conda install -c soft-matter trackpy`
+
+### 10. SET UP A SEPARATE PYTHON DEVELOPMENT ENVIRONMENT FOR TRACKPY
+
+To create a separate python development environment for trackpy, type `conda create --name py36 python=3.6`. This creates an environment named "py36" that runs python 3.6.
+
+To activate the new environment, type: `source activate py36` then type `jupyter notebook` and copy the 
