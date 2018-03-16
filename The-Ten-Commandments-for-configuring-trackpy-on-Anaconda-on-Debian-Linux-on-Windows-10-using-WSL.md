@@ -68,7 +68,11 @@ Now you are inside your new environment, type:
 
 ### 10. INSTALL THE LATEST TRACKPY (TRACKPY 0.3.3 CAN USE PYTHON 3.6)
 
-To get the latest trackpy, type:
+Before installing trackpy, I updated conda as suggested by the conda installer (which is easy to miss):
+
+`conda update -n base conda`
+
+Then to get the latest trackpy, type:
 
 `conda install -c conda-forge trackpy`
 
