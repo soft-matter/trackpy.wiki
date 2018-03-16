@@ -28,9 +28,9 @@ This required for unzipping stuff (my install required the apt-get update (above
 `sudo apt-get install bzip2`
 
 ### 6. DOWNLOAD AND INSTALL ANACONDA
-Downloaded Anaconda for Linux (> 500 MB) to Win10 downloads folder then..... 
+I downloaded Anaconda for Linux (> 500 MB) to Win10 downloads folder then ran the install script directly from the Debian bash command line. You will need to change the following a little bit to enter the right path to the downloaded file. (As you can see, the Windows file system is directly available through the Linux /mnt/ folder, so the path in Windows syntax would be `C:\Users\YOUR_HOME_FOLDER_NAME\Downloads\`.)
 
-bash /mnt/c/Users/robwa/Downloads/Anaconda3-5.1.0-Linux-x86_64.sh
+`bash /mnt/c/Users/YOUR_HOME_FOLDER_NAME/Downloads/Anaconda3-5.1.0-Linux-x86_64.sh`
 
 During the Anaconda install, you will be asked about installing Visual Studio Code (VSC). This take ages and adds piles of stuff. I don't think VSC is necessary if you are using `jupyter notebook` (see below) and wish I had not installed it :-(
 
