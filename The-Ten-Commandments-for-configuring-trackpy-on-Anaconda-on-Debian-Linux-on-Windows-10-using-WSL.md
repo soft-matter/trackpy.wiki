@@ -40,7 +40,11 @@ I used the default install locations. During the Anaconda install, you will be a
 
 ### 7. RESTART DEBIAN TO SET ALL PATHS AND WHATEVER ELSE
 
-Type `exit` in the bash shell to close and exit your Linux system. Then restart Debian and log in.
+Type:
+
+`exit`
+
+in the bash shell to close and exit your Linux system. Then restart Debian and log in.
 
 ### 8. SET UP A SEPARATE PYTHON DEVELOPMENT ENVIRONMENT FOR TRACKPY
 
@@ -70,7 +74,11 @@ The following does NOT get the latest version:
 
 `conda install -c soft-matter trackpy`
 
-Type `jupyter notebook` to start working on your trackpy code.
+Type:
+
+`jupyter notebook`
+
+to start working on your trackpy code.
 
 # DOWNLOAD THE TRACKPY EXAMPLE CODE FROM GITHUB
 
