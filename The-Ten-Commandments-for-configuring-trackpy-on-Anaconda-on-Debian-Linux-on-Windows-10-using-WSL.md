@@ -46,23 +46,9 @@ Type:
 
 in the bash shell to close and exit your Linux system. Then restart Debian and log in.
 
-### 8. SET UP A SEPARATE PYTHON DEVELOPMENT ENVIRONMENT FOR TRACKPY
-
-To create a separate python development environment for trackpy, type:
-
-`conda create --name py36 python=3.6`
-
-This creates an environment named "py36" that runs python 3.6. To activate the new environment, type: 
-
-`source activate py36`
-
-You can see all of the available conda environments by typing:
-
-`conda env list`
-
 ### 9. INSTALL PIMS
 
-Now you are inside your new environment, type:
+To install pims type:
 
 `pip install pims`
 
@@ -80,17 +66,31 @@ The following does NOT get the latest version:
 
 `conda install -c soft-matter trackpy`
 
-Type:
+### 8. SET UP A SEPARATE PYTHON DEVELOPMENT ENVIRONMENT FOR TRACKPY
+
+To create a separate python development environment for trackpy, type:
+
+`conda create --name py36 python=3.6`
+
+This creates an environment named "py36" that runs python 3.6. To activate the new environment, type: 
+
+`source activate py36`
+
+You can see all of the available conda environments by typing:
+
+`conda env list`
+
+To start working on your trackpy code, type:
 
 `jupyter notebook`
 
-to start working on your trackpy code, or grab the trackpy demo code from GitHub using the next section.
+or grab the trackpy demo code from GitHub using the next section.
 
 # DOWNLOAD THE TRACKPY EXAMPLE CODE FROM GITHUB
 
 ### 1. INSTALL THE GIT STUFF
 
-I first switched back to the "root" environment by typing:
+First switch back to the "root" environment by typing:
 
 `source activate root`
 
@@ -102,16 +102,20 @@ Ref: https://www.cyberciti.biz/faq/debian-ubunut-linux-download-a-git-repository
 
 ### 2. INSTALL THE TRACKPY EXAMPLE CODE
 
-I first switched back to my python3.6 environment "py36" by typing:
+Switch back to the python3.6 environment "py36" by typing:
 
 `source activate py36`
 
-The following will download all the trackpy example into its own folder named "trackpy-examples", so navigate to the location where you want this folder and type the following. I typed:
+You will now be inside your own `home` folder:
 
 `cd ~`
 
-to go to my home folder and ran the command from that location.
+The following will download all the trackpy example code from Github into its own folder named "trackpy-examples". Navigate to the location where you want this folder (or do nothing to install in your `home` folder) and type the following.
 
 `git clone https://github.com/soft-matter/trackpy-examples.git`
 
-The full array of example code should now be viewable inside Jupyter Notebook (to refresh the folder contents, there is a refresh button inside the notebook).
+To start working on your trackpy code, type:
+
+`jupyter notebook`
+
+The full array of example code should now be viewable inside Jupyter Notebook (to refresh the folder contents, there is a refresh button inside the notebook). 
