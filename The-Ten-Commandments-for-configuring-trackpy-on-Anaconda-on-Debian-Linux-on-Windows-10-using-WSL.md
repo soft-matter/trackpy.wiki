@@ -118,4 +118,6 @@ To start working on your trackpy code, type:
 
 `jupyter notebook`
 
-The full array of example code should now be viewable inside Jupyter Notebook (to refresh the folder contents, there is a refresh button inside the notebook). 
+The full array of example code should now be viewable inside Jupyter Notebook at:
+
+`/trackpy-examples/notebooks`. 
