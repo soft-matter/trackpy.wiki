@@ -14,6 +14,8 @@ Ref: https://docs.microsoft.com/en-us/windows/wsl/install-win10
 ### 2. INSTALL LINUX
 Go to the Windows 10 App Store and search "Debian" (or other distro, but Debian is used in these notes). Click "Install" and wait a minute for it to install. (You do of course need an account to use the App Store).
 
+_**NOTE:** Why use Debian? Because it is rock-solid and small (76 MB from the App Store)_
+
 ### 3. RUN LINUX
 Press the Windows key on your keyboard and type "Debian" and run it. You should now be running the bash shell and can type commands. At the command prompt, enter a username and password (twice). That's it. Done. From now on, it literally takes a couple of seconds to run Linux and get the bash command line inside Windows 10!!!
 
