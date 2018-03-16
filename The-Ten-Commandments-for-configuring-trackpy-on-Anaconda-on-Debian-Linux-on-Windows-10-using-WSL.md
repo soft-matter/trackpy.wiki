@@ -80,7 +80,7 @@ Type:
 
 `jupyter notebook`
 
-to start working on your trackpy code.
+to start working on your trackpy code, or grab the trackpy demo code from GitHub using the next section.
 
 # DOWNLOAD THE TRACKPY EXAMPLE CODE FROM GITHUB
 
