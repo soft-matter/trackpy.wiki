@@ -17,6 +17,8 @@ Go to the Windows 10 App Store and search "Debian" (or other distro, but Debian 
 ### 3. RUN LINUX
 Press the Windows key on your keyboard and type "Debian" and run it. You should now be running the bash shell and can type commands. At the command prompt, enter a username and password (twice). That's it. Done. From now on, it literally takes a couple of seconds to run Linux and get the bash command line inside Windows 10!!!
 
+_**NOTE:** You can start multiple separate Linux instances by just running it multiple times._
+
 ### 4. UPDATE LINUX
 To update your system with the latest stuff, type:
 
