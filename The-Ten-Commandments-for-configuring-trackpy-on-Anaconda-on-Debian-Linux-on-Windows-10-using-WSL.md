@@ -62,7 +62,9 @@ You can see all of the available conda environments by typing:
 
 ### 9. INSTALL PIMS
 
-Now you are inside your new environment, type `pip install pims`    (or should this be `sudo pip install pims`?)
+Now you are inside your new environment, type:
+
+`pip install pims`    (or should this be `sudo pip install pims`?)
 
 ### 10. INSTALL THE LATEST TRACKPY (TRACKPY 0.3.3 CAN USE PYTHON 3.6)
 
