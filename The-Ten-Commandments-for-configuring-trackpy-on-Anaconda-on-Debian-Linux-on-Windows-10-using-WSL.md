@@ -1,4 +1,6 @@
-**2018-03-17**
+**By Resonanz: 2018-03-17**
+
+# MAKE A WORKING TRACKPY INSTALLATION
 
 WSL, or Windows Subsystem for Linux, enables us to use Linux (no GUI, various distros) right inside Windows 10. To set this up is a really simple process: Enable WSL then go to the Windows App Store and click "Install". Here are the steps:
 
