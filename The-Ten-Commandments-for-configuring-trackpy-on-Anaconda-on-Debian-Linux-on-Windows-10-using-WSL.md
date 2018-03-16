@@ -98,6 +98,10 @@ Ref: https://www.cyberciti.biz/faq/debian-ubunut-linux-download-a-git-repository
 
 ### 2. INSTALL THE TRACKPY EXAMPLE CODE
 
+I first switched back to my python3.6 environment "py36" by typing:
+
+`source activate py36`
+
 The following will download all the trackpy example into its own folder named "trackpy-examples", so navigate to the location where you want this folder and type the following. I typed:
 
 `cd ~`
