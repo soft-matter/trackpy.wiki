@@ -44,7 +44,7 @@ Type `exit` in the bash shell to close and exit your Linux system. Then restart 
 
 ### 8. SET UP A SEPARATE PYTHON DEVELOPMENT ENVIRONMENT FOR TRACKPY
 
-To create a separate python development environment for trackpy, type 
+To create a separate python development environment for trackpy, type:
 
 `conda create --name py36 python=3.6`
 
@@ -52,7 +52,9 @@ This creates an environment named "py36" that runs python 3.6. To activate the n
 
 `source activate py36`
 
-You can see all of the available conda environments by typing `conda env list`.
+You can see all of the available conda environments by typing:
+
+`conda env list`
 
 ### 9. INSTALL PIMS
 
@@ -60,9 +62,13 @@ Now you are inside your new environment, type `pip install pims`    (or should t
 
 ### 10. INSTALL THE LATEST TRACKPY (TRACKPY 0.3.3 CAN USE PYTHON 3.6)
 
-To get the latest trackpy, use `conda install -c conda-forge trackpy`
+To get the latest trackpy, type:
 
-The following does NOT get the latest version: `conda install -c soft-matter trackpy`
+`conda install -c conda-forge trackpy`
+
+The following does NOT get the latest version:
+
+`conda install -c soft-matter trackpy`
 
 Type `jupyter notebook` to start working on your trackpy code.
 
