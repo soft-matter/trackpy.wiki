@@ -40,21 +40,25 @@ During the Anaconda install, you will be asked about installing Visual Studio Co
 
 Type `exit` in the bash shell to close and exit your Linux system. Then restart Debian and log in.
 
-### 8. INSTALL PIMS
+### 8. SET UP A SEPARATE PYTHON DEVELOPMENT ENVIRONMENT FOR TRACKPY
 
-Type `pip install pims`    (or should this be `sudo pip install pims`?)
+To create a separate python development environment for trackpy, type `conda create --name py36 python=3.6`. This creates an environment named "py36" that runs python 3.6.
 
-### 9. INSTALL THE LATEST TRACKPY (TRACKPY 0.3.3 CAN USE PYTHON 3.6)
+To activate the new environment, type: `source activate py36`.
+
+You can see all of the available conda environments by typing `conda env list`.
+
+### 9. INSTALL PIMS
+
+Now you are inside your new environment, type `pip install pims`    (or should this be `sudo pip install pims`?)
+
+### 10. INSTALL THE LATEST TRACKPY (TRACKPY 0.3.3 CAN USE PYTHON 3.6)
 
 To get the latest trackpy, use `conda install -c conda-forge trackpy`
 
 The following does NOT get the latest version: `conda install -c soft-matter trackpy`
 
-### 10. SET UP A SEPARATE PYTHON DEVELOPMENT ENVIRONMENT FOR TRACKPY
-
-To create a separate python development environment for trackpy, type `conda create --name py36 python=3.6`. This creates an environment named "py36" that runs python 3.6.
-
-To activate the new environment, type: `source activate py36` then type `jupyter notebook` to start working on your code.
+Type `jupyter notebook` to start working on your trackpy code.
 
 # DOWNLOAD THE TRACKPY EXAMPLE CODE FROM GITHUB
 
