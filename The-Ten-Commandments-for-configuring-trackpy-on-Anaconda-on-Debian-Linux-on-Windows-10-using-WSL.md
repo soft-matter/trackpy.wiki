@@ -92,7 +92,11 @@ Ref: https://www.cyberciti.biz/faq/debian-ubunut-linux-download-a-git-repository
 
 ### 2. INSTALL THE TRACKPY EXAMPLE CODE
 
-The following will download all the trackpy example into its own folder named "trackpy-examples", so navigate to the location where you want this folder and type the following. I typed `cd ~` to go to my home folder and ran the command from that location.
+The following will download all the trackpy example into its own folder named "trackpy-examples", so navigate to the location where you want this folder and type the following. I typed:
+
+`cd ~`
+
+to go to my home folder and ran the command from that location.
 
 `git clone https://github.com/soft-matter/trackpy-examples.git`
 
