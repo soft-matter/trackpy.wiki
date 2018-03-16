@@ -36,7 +36,7 @@ I downloaded Anaconda for Linux (> 500 MB) to Win10 downloads folder then ran th
 
 `bash /mnt/c/Users/YOUR_HOME_FOLDER_NAME/Downloads/Anaconda3-5.1.0-Linux-x86_64.sh`
 
-During the Anaconda install, you will be asked about installing Visual Studio Code (VSC). This take ages and adds piles of stuff. I don't think VSC is necessary if you are using `jupyter notebook` (see below) and wish I had not installed it :-(
+I used the default install locations. During the Anaconda install, you will be asked about installing Visual Studio Code (VSC). This take ages and adds piles of stuff. I don't think VSC is necessary if you are using `jupyter notebook` (see below) and wish I had not installed it :-(
 
 ### 7. RESTART DEBIAN TO SET ALL PATHS AND WHATEVER ELSE
 
