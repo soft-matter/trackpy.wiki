@@ -44,9 +44,13 @@ Type `exit` in the bash shell to close and exit your Linux system. Then restart 
 
 ### 8. SET UP A SEPARATE PYTHON DEVELOPMENT ENVIRONMENT FOR TRACKPY
 
-To create a separate python development environment for trackpy, type `conda create --name py36 python=3.6`. This creates an environment named "py36" that runs python 3.6.
+To create a separate python development environment for trackpy, type 
 
-To activate the new environment, type: `source activate py36`.
+`conda create --name py36 python=3.6`
+
+This creates an environment named "py36" that runs python 3.6. To activate the new environment, type: 
+
+`source activate py36`.
 
 You can see all of the available conda environments by typing `conda env list`.
 
