@@ -50,7 +50,7 @@ To create a separate python development environment for trackpy, type
 
 This creates an environment named "py36" that runs python 3.6. To activate the new environment, type: 
 
-`source activate py36`.
+`source activate py36`
 
 You can see all of the available conda environments by typing `conda env list`.
 
