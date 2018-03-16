@@ -86,6 +86,12 @@ to start working on your trackpy code.
 
 ### 1. INSTALL THE GIT STUFF
 
+I first switched back to the "root" environment by typing:
+
+`source activate root`
+
+then:
+
 `sudo apt-get install git git-core`
 
 Ref: https://www.cyberciti.biz/faq/debian-ubunut-linux-download-a-git-repository/
