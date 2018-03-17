@@ -3,27 +3,29 @@
 ### Installing the Python "Scientific Stack"
 
 1. Download [Anaconda](https://store.continuum.io/cshop/anaconda/), a free installer that includes Python and all the common scientific packages. It installs like any other program on Windows, OSX, or Linux.
-2. Double-click "IPython Notebook." You're up and running!
+2. Double-click "Jupyter Notebook." You're up and running!
 
-### Installing Special Packages
+In a Jupyter notebook, press hold down Shift and press Enter to execute a command using with Python.
 
-If you need any special packages not included in Anaconda -- including, for example, trackpy -- open up an IPython notebook. First try:
+### Installing Packages
 
-    !conda install name_of_package
+If you need any special packages not included in Anaconda -- including, for example, trackpy -- open up the Command Prompt / Terminal (or Jupyter, in that case, start the following commands with an exclamation mark). First try:
 
-If that fails, instead type:
+    conda install trackpy
 
-    !pip install name_of_package
+If that fails use the `conda-forge` channel, which contains much more packages:
 
-As always in an IPython notebook, press hold down Shift and press Enter to execute the command.
+    conda install trackpy -c conda-forge
 
-Incidentally, the exclamation points at the front of each line tell IPython to send those commands directly to the computer -- not to Python itself. You can run those commands outside IPython in a Command Prompt (Windows) or Terminal (Mac). If you do, you must omit the exclamation mark.
+If that still fails, you will have to obtain the source packages from PyPI. This may be elaborate on windows.
+
+    pip install trackpy
 
 ## What is conda, and what is pip?
 
 PyPI, the [Python Package Index](pypi.python.org/), is a collection of every public Python package. The `pip` command connects to PyPI online, finds the package by name, downloads the source code, and tries to install it.
 
-The conda project aims to make installation faster and more reliable than pip. It is maintained by the same people who distribute the Anaconda installer.
+The Conda project aims to make installation faster and more reliable than pip. It is maintained by the same people who distribute the Anaconda installer.
 
 Conda downloads and installs ready-to-use packages specific to whatever operating system you are using. (In technical terms, these are *precompiled binaries*.) Not every package is available through conda yet, but it's always worth trying `conda` first. It's always faster than `pip`, it's more user-friendly, and it's much less error-prone.
 
@@ -31,13 +33,21 @@ Conda downloads and installs ready-to-use packages specific to whatever operatin
 
 To upgrade to the latest released version of a project try:
 
-    !conda update name_of_project
+    conda update trackpy
 
 and, if that fails,
 
-    !pip install --upgrade name_of_project
+    pip install --upgrade trackpy
 
-Again, the exclamations points are only necessary if you run these commands from Python. If you are working from a Command Prompt (Terminal), omit them.
+Again, if you want to invoke these from inside the Notebook, start with an exclamation mark (`!pip install ...`).
+
+### Using Conda environments
+
+More advanced users often like to separate Python instances into environments, so that each projects can have its own set of packages. Create an environment with name `py36` and python version 3.6 as follows:
+
+    conda create --name py36 python=3.6 nb_conda trackpy
+
+We installed `nb_conda` so that Jupyter notebook sees the new environment as well.
 
 ## How do get updates before they are released? (And why would I want to?)
 
@@ -54,6 +64,12 @@ And here are some examples.
     !pip install --upgrade http://github.com/matplotlib/matplotlib/zipball/master
     !pip install --upgrade http://github.com/soft-matter/trackpy/zipball/master
 
-For more advanced users, if you intend to edit the source code yourself, you should use a command like:
+## Editing the trackpy source code
 
-    !pip install -e git+https://github.com/soft-matter/trackpy.git
+For more advanced users, you may clone the trackpy repository using Git:
+
+    !git clone https://github.com/soft-matter/trackpy.git
+
+And then install in development mode:
+
+    !python setup.py develop
