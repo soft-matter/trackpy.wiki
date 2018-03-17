@@ -5,5 +5,3 @@ Welcome to the trackpy wiki!
 [[Information for Contributors]]
 
 [[Release Checklist]]
-
-[[The Ten Commandments for configuring trackpy on Anaconda on Debian Linux on Windows 10 using WSL]]
