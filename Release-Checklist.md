@@ -11,6 +11,7 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 * Make sure dependencies listed in `setup.py` are up to date, including their minimum versions.
 * Reserve a DOI on zenodo.org
 * Only before the actual release: add the new DOI and record page to the table of citations in `doc/introduction.rst` and update the image and the link of the DOI badge at the top of the README (like [this PR](https://github.com/soft-matter/trackpy/pull/375)).
+* Update the link in the whatsnew doc page
 * Tag a release candidate like `git tag v0.0.0rc1`.
 * Push the tags to the `soft-matter/trackpy` repo.
 
@@ -28,11 +29,7 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
 * Install [twine](https://github.com/pypa/twine) to register and upload the source distribution to Pypi
 
-* Register the new version on PyPI
-
-  `twine register dist/the_precise_name_of_your_release.tar.gz` (insecure)
-
-* Upload the source distribution, compressed as zip and as tarball.
+* Register and upload the source distribution, compressed as zip and as tarball.
 
   `twine upload dist/*`
 
