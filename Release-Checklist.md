@@ -33,25 +33,7 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
   `twine upload dist/*`
 
-* Update the conda recipe. You will need to change the `source` block in `meta.yml` and possibly the `requirements` block as well.
-
-* Create conda builds for various versions of python and numpy.
-  
-  `conda build . --python=2.7`
-
-  `conda build . --python=3.4`
-
-  etc.
-
-  N.B. If the `meta.yaml` specifies `numpy=x.x`, a separate build will be made for each (recent) major release on numpy.
-
-* Make versions of these builds for every platform. (This only works with pure Python packages. If C extensions are ever reintroduced, we will need to build them separately on systems that are actually running the respective platforms.)
-
-  `conda convert name-of-archived-binary-file --platform all`
-
-* Upload the conda builds to the binstar.org/soft-matter
-
-   `binstar upload name-of-archived-binary-file -u soft-matter`
+* Update the conda recipe at [conda forge](https://github.com/conda-forge/trackpy-feedstock).
 
 * If all reports are positive, repeat, tagging an actual release.
 
