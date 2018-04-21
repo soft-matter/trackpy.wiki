@@ -9,8 +9,8 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 # Checklist
 * Make sure all issues tagged with the release's milestone are closed or moved to a future milestone.
 * Make sure dependencies listed in `setup.py` are up to date, including their minimum versions.
-* Reserve a DOI on zenodo.org
-* Only before the actual release: add the new DOI and record page to the table of citations in `doc/introduction.rst` and update the image and the link of the DOI badge at the top of the README (like [this PR](https://github.com/soft-matter/trackpy/pull/375)).
+* Reserve a DOI on zenodo.org by clicking "Add version" (we use Zenodo versioning since Trackpy v0.4)
+* Only before the actual release: add the new DOI and record page to the table of citations in `doc/introduction.rst`. The README.rst one is the 'umbrella' Zenodo entry, which should not be changed. 
 * Update the link in the whatsnew doc page
 * Tag a release candidate like `git tag v0.0.0rc1`.
 * Push the tags to the `soft-matter/trackpy` repo.
@@ -25,15 +25,15 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
 * Build the source distribution packages
 
-  `python setup.py sdist --formats=gztar,zip`
+  `python setup.py sdist`
 
 * Install [twine](https://github.com/pypa/twine) to register and upload the source distribution to Pypi
 
 * Register and upload the source distribution, compressed as zip and as tarball.
 
-  `twine upload dist/*`
+  `twine upload dist/<name of package>.tar.gz`
 
-* Update the conda recipe at [conda forge](https://github.com/conda-forge/trackpy-feedstock).
+* Wait for the regro-autotick-bot to file a PR at [conda forge](https://github.com/conda-forge/trackpy-feedstock) to   update the conda recipe. **Make sure the versions agree with setup.py**.
 
 * If all reports are positive, repeat, tagging an actual release.
 
