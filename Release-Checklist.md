@@ -17,6 +17,11 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
   `git push upstream --tags`
 
+* Update trackpy-examples if needed
+    * If you suspect that any API changes in trackpy or PIMS have broken the tutorials (especially the walkthrough), make sure there's an issue *in the trackpy repository*, tagged for this release milestone, to update the notebooks in https://github.com/soft-matter/trackpy-examples .
+    * In a new branch of trackpy-examples, edit and re-run the affected notebooks on your own computer. See tips in the trackpy-examples wiki.
+    * Submit a PR for trackpy-examples and make sure it gets reviewed.
+
 * Install pypandoc, which renders the README.
 
 * Reinstall trackpy locally to ensure that the version number is updated by versioneer.
@@ -39,7 +44,12 @@ Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions 
 
 * Check the version of the `dev` docs [here](http://soft-matter.github.io/trackpy/dev/)
 
-* Manually make some change on the docs repo: force-pull the docs repository (`git fetch --all`, `git reset --hard origin/master`), then copy over the `dev` docs to a new version folder (e.g. `v0.3.1`) and finally, edit the redirect of the `stable` docs.
+* Manually make some change on the [docs repository](https://github.com/soft-matter/soft-matter.github.io): 
+    * force-pull the docs repository (`git fetch --all`, `git reset --hard origin/master`)
+    * copy over the `dev` docs to a new version folder (e.g. `v0.3.1`)
+    * edit the redirect of the `stable` docs
+    * edit `robots.txt` to keep old versions of the docs from appearing in search results
+    * push the docs repository
 
 * Draft and publish the release on GitHub, linking to the whatsnew page in the docs (something like http://soft-matter.github.io/trackpy/v0.3.1/whatsnew.html)
 
