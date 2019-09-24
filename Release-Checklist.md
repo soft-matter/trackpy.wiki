@@ -41,7 +41,7 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 
 1. If all checks (including all automated tests on trackpy-feedstock) are positive, repeat, tagging an actual release.
 
-1. Check the version of the `dev` docs [here](http://soft-matter.github.io/trackpy/dev/)
+1. Check the version of the `dev` docs [here](http://soft-matter.github.io/trackpy/dev/). If the content is up to date, but the new version you tagged is not listed at the top of the page, you need to restart the latest Travis build on the `master` branch. Go to the [list of branches on Travis](https://travis-ci.org/soft-matter/trackpy/branches), click on the build (e.g. "#1234 passed"), and then click "Restart build".
 
 1. Manually make some change on the [docs repository](https://github.com/soft-matter/soft-matter.github.io): 
     * force-pull the docs repository (`git fetch --all`, `git reset --hard origin/master`)
