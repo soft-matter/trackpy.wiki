@@ -4,7 +4,7 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 
 # Checklist
 1. Make sure all issues tagged with the release's milestone are closed or moved to a future milestone.
-1. Make sure dependencies listed in `setup.py` are up to date, including their minimum versions.
+1. Make sure dependencies listed in `setup.py` are up to date, including their minimum versions. Make sure that all packages (i.e. subdirectories with required code) within trackpy are listed here.
 1. Reserve a DOI on zenodo.org by clicking "Add version" (we use Zenodo versioning since Trackpy v0.4)
 1. Only before the actual release: add the new DOI and record page to the table of citations in `doc/introduction.rst`. The README.rst one is the 'umbrella' Zenodo entry, which should not be changed. 
 1. Update the link in the whatsnew doc page
@@ -28,15 +28,18 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 
     `python setup.py sdist`
 
-1. Install [twine](https://github.com/pypa/twine) to register and upload the source distribution to Pypi
+1. Install [twine](https://github.com/pypa/twine) to register and upload the source distribution to PyPI. You need to be a maintainer of trackpy on PyPI; you can ask Dan Allan to add you.
 
 1. Register and upload the source distribution, compressed as zip and as tarball.
 
     `twine upload dist/<name of package>.tar.gz`
 
-1. Wait for the regro-autotick-bot to file a PR at [conda forge](https://github.com/conda-forge/trackpy-feedstock) to   update the conda recipe. **Make sure the versions agree with setup.py**.
+1. Wait for the regro-autotick-bot to file a PR at [conda forge](https://github.com/conda-forge/trackpy-feedstock) to   update the conda recipe. **Make sure the versions agree with setup.py**. *If you don't see this happen automatically,*
+    * Go to the [PyPI release page](https://pypi.org/project/trackpy/) and get the SHA256 hash of this release from the downloads page.
+    * Create a pull request **from your fork or soft-matter's fork** of the [conda forge feedstock](https://github.com/conda-forge/trackpy-feedstock), updating `recipe/meta.yaml` with information from the PyPI release.
+    * As you are creating the PR, follow the helpful checklist in the default PR message!
 
-1. If all reports are positive, repeat, tagging an actual release.
+1. If all checks (including all automated tests on trackpy-feedstock) are positive, repeat, tagging an actual release.
 
 1. Check the version of the `dev` docs [here](http://soft-matter.github.io/trackpy/dev/)
 
