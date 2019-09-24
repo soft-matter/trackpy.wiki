@@ -28,7 +28,7 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 
     `python setup.py sdist`
 
-1. Install [twine](https://github.com/pypa/twine) to register and upload the source distribution to PyPI. You need to be a maintainer of trackpy on PyPI; you can ask Dan Allan to add you.
+1. Install [twine](https://github.com/pypa/twine) to register and upload the source distribution to PyPI. You need to be a maintainer or owner of trackpy on PyPI; you can ask an existing owner to add you.
 
 1. Register and upload the source distribution, compressed as zip and as tarball.
 
