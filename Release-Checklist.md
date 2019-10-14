@@ -34,7 +34,9 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 
     `twine upload dist/<name of package>.tar.gz`
 
-1. Wait for the regro-autotick-bot to file a PR at [conda forge](https://github.com/conda-forge/trackpy-feedstock) to update the conda recipe (it may take an hour or more). **Make sure the versions agree with setup.py**. **Don't merge** the release candidate PR! *If you don't see a PR appear automatically,*
+1. **For the actual release:** Wait for the regro-autotick-bot to file a PR at [conda forge](https://github.com/conda-forge/trackpy-feedstock) to update the conda recipe (it may take an hour or more). **Make sure the versions agree with setup.py**. 
+
+2. **For a release candidate:** the bot will not create a PR. It's still a good idea to manually create a test PR at [conda forge](https://github.com/conda-forge/trackpy-feedstock); this will cause the automated CI tests to check that the conda package will build smoothly. **Don't merge** your release candidate PR!
     * Go to the [PyPI release page](https://pypi.org/project/trackpy/) and get the SHA256 hash of this release from the downloads page.
     * Create a pull request **from your fork or soft-matter's fork** of the [conda forge feedstock](https://github.com/conda-forge/trackpy-feedstock), updating `recipe/meta.yaml` with information from the PyPI release.
     * As you are creating the PR, follow the helpful checklist in the default PR message!
