@@ -5,8 +5,6 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 # Checklist
 1. Make sure all issues tagged with the release's milestone are closed or moved to a future milestone.
 1. Make sure dependencies listed in `setup.py` are up to date, including their minimum versions. Make sure that all packages (i.e. subdirectories with required code) within trackpy are listed here.
-1. Reserve a DOI on zenodo.org by clicking "Add version" (we use Zenodo versioning since Trackpy v0.4)
-1. Only before the actual release: add the new DOI and record page to the table of citations in `doc/introduction.rst`. The README.rst one is the 'umbrella' Zenodo entry, which should not be changed. 
 1. Update the link in the whatsnew doc page
 1. Tag a release candidate like `git tag v0.0.0rc1`.
 1. Push the tags to the `soft-matter/trackpy` repo.
@@ -54,4 +52,4 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 
 1. Draft and publish the release on GitHub, linking to the whatsnew page in the docs (something like http://soft-matter.github.io/trackpy/v0.3.1/whatsnew.html)
 
-1. Manually fill out the Zenodo entry, using the previous one as example. Upload the sdist and publish.
+1. Follow the Zenodo link in the "Introduction" page of the documentation to check that the new version is present and has a unique DOI.
