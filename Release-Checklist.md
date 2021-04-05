@@ -16,7 +16,7 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
     * In a new branch of trackpy-examples, edit and re-run the affected notebooks on your own computer. See tips in the trackpy-examples wiki.
     * Submit a PR for trackpy-examples and make sure it gets reviewed.
 
-1. Install pypandoc, which renders the README.
+1. Install setuptools >=38.6.0 twine >=1.11.0 wheel >=0.31.0
 
 1. Reinstall trackpy locally to ensure that the version number is updated by versioneer.
 
