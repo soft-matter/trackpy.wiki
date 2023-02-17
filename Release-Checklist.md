@@ -15,6 +15,7 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 1. Update trackpy-examples if needed
     * If you suspect that any API changes in trackpy or PIMS have broken the tutorials (especially the walkthrough), make sure there's an issue *in the trackpy repository*, tagged for this release milestone, to update the notebooks in https://github.com/soft-matter/trackpy-examples .
     * In a new branch of trackpy-examples, edit and re-run the affected notebooks on your own computer. See tips in the trackpy-examples wiki.
+    * [Build the docs](https://github.com/soft-matter/trackpy/wiki/Building-and-Uploading-the-Documentation) if you want to check that the notebooks render correctly.
     * Submit a PR for trackpy-examples and make sure it gets reviewed.
 
 1. Install or upgrade the build requirements `pip install --upgrade setuptools twine wheel`
@@ -27,7 +28,7 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 
     `python setup.py sdist`
 
-1. [Rebuild the docs](https://github.com/soft-matter/trackpy/wiki/Building-and-Uploading-the-Documentation) and upload to gh-pages. Make these the [`dev` docs](http://soft-matter.github.io/trackpy/dev/).
+1. [Rebuild the docs](https://github.com/soft-matter/trackpy/wiki/Building-and-Uploading-the-Documentation) and upload to the soft-matter.github.io repository. Make these the [`dev` docs](http://soft-matter.github.io/trackpy/dev/).
 
 1. Install [twine](https://github.com/pypa/twine) to register and upload the source distribution to PyPI. You need to be a maintainer or owner of trackpy on PyPI; you can ask an existing owner to add you.
 
@@ -45,7 +46,7 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 1. If all checks (including all automated tests on trackpy-feedstock) are positive, repeat, tagging an actual release and merging the trackpy-feedstock PR.
 
 1. Manually make some change on the [docs repository](https://github.com/soft-matter/soft-matter.github.io): 
-    * force-pull the docs repository (`git fetch --all`, `git reset --hard origin/master`)
+    * force-pull the docs repository (`git fetch --all`, `git reset --hard origin/master` or `origin/upstream`)
     * copy over the `dev` docs to a new version folder (e.g. `v0.3.1`)
     * edit the redirect of the `stable` docs
     * edit `robots.txt` to keep old versions of the docs from appearing in search results
