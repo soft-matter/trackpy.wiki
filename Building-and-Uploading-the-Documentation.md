@@ -22,3 +22,4 @@ This publishes the built docs to the `dev` directory in the [docs repository](ht
 * Inside this repository, `rm -r trackpy/dev`
 * `mv ../trackpy/doc/_build/html trackpy/dev`
 * Commit and push the docs repository
+* [View the new `dev` docs](http://soft-matter.github.io/trackpy/dev/)
