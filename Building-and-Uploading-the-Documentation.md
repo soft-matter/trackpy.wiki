@@ -2,7 +2,7 @@ The documentation requires trackpy and trackpy-examples. The repos are expected 
 
 ## Requirements
 
-    pip install sphinx_bootstrap_theme
+    pip install sphinx_bootstrap_theme nbconvert numpydoc
 
 ## Building the docs
 
