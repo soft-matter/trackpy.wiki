@@ -15,8 +15,8 @@ From the directory `trackpy/doc`,
 
 ## Uploading the docs
 
-You can upload from any branch. Make sure that branch is clean (nothing uncommitted). Then, from the directory `trackpy/doc`,
-
-    make gh-pages
-
-This will delete the files built by the commands above, and it will leave you in the branch called `gh-pages`.
+This publishes the built docs to the `dev` directory in the [docs repository](https://github.com/soft-matter/soft-matter.github.io): 
+    * force-pull the docs repository (`git fetch --all`, `git reset --hard origin/master`)
+    * Inside this repository, `rm -r dev`
+    * `mv ../trackpy/doc/_build/html dev`
+    * Commit and push the docs repository
