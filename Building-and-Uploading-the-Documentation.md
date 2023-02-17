@@ -18,7 +18,7 @@ From the directory `trackpy/doc`,
 This publishes the built docs to the `dev` directory in the [docs repository](https://github.com/soft-matter/soft-matter.github.io): 
 
 * Make sure you have the `soft-matter.github.io` repository cloned into a directory alongside your trackpy project.
-* force-pull the docs repository (`git fetch --all`, `git reset --hard origin/master`)
+* force-pull the docs repository (`git fetch --all`, `git reset --hard origin/master` or `upstream/master` depending on how you're set up)
 * Inside this repository, `rm -r trackpy/dev`
 * `mv ../trackpy/doc/_build/html trackpy/dev`
 * Commit and push the docs repository
