@@ -4,6 +4,8 @@ The documentation requires trackpy and trackpy-examples. The repos are expected 
 
     pip install sphinx_bootstrap_theme nbconvert numpydoc
 
+Note that as of February 2023, the docs would not build successfully with Python 3.10. Use Python 3.9 instead.
+
 ## Building the docs
 
 The first time only, you must create a branch called `gh-pages`. Then checkout whatever branch you wish to build the docs from.
