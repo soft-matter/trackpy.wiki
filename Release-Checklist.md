@@ -1,11 +1,12 @@
 # The Situation
 
-For several years, PIMS and trackpy have been pure Python packages, so building them on all platforms is straightforward. No matter which platform you happen to be working on, you can upload the source to PyPI. Building conda packages for all architectures is handled by conda-forge. Thus, releasing PIMS and trackpy is simpler than it used to be. If C extensions are ever reintroduced into PIMS or trackpy, automated Windows and Linux builds should be set up with appveyor and Travis CI.
+For several years, PIMS and trackpy have been pure Python packages, so building them on all platforms is straightforward. No matter which platform you happen to be working on, you can upload the source to PyPI. Building conda packages for all architectures is handled by conda-forge.
 
 # Checklist
 1. Make sure all issues tagged with the release's milestone are closed or moved to a future milestone.
 1. Make sure dependencies listed in `setup.py` are up to date, including their minimum versions. Make sure that all packages (i.e. subdirectories with required code) within trackpy are listed here.
 1. Update the link in the whatsnew doc page
+1. Make sure you can build the docs locally. Check the generated HTML in your web browser for any obvious problems.
 1. Tag a release candidate like `git tag v0.0.0rc1`.
 1. Push the tags to the `soft-matter/trackpy` repo.
 
