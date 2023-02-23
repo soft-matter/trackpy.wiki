@@ -7,10 +7,10 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 1. Make sure dependencies listed in `setup.py` are up to date, including their minimum versions. Make sure that all packages (i.e. subdirectories with required code) within trackpy are listed here.
 1. Update the link in the whatsnew doc page
 1. Make sure you can [build the docs](https://github.com/soft-matter/trackpy/wiki/Building-and-Uploading-the-Documentation) locally. Check the generated HTML in your web browser for any obvious problems.
-1. Tag a release candidate like `git tag v0.0.0rc1`.
-1. Push the tags to the `soft-matter/trackpy` repo.
+1. On the GitHub Releases page, publish a new release candidate with the appropriate tag, e.g. `v0.0.0rc1`. **For this release candidate, be sure to check the box marking this as a pre-release.** Include appropriate release notes in Markdown format (for the release candidate this could just be a link to http://soft-matter.github.io/trackpy/dev/whatsnew.html ).
+1. Fetch the new tag to your computer.
 
-    `git push upstream --tags`
+    `git fetch --all --tags`
 
 1. Update trackpy-examples if needed
     * If you suspect that any API changes in trackpy or PIMS have broken the tutorials (especially the walkthrough), make sure there's an issue *in the trackpy repository*, tagged for this release milestone, to update the notebooks in https://github.com/soft-matter/trackpy-examples .
@@ -36,6 +36,8 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 
     `twine upload dist/<name of package>.tar.gz`
 
+1. Follow the Zenodo link in the "Introduction" page of the documentation, or just check Zenodo's [GitHub status page](https://zenodo.org/account/settings/github/repository/soft-matter/trackpy) directly, to check that the new release (or release candidate) is present and has a unique DOI.
+
 1. **For the actual release:** Wait for the regro-autotick-bot to file a PR at [conda forge](https://github.com/conda-forge/trackpy-feedstock) to update the conda recipe (it may take an hour or more). **Make sure the versions agree with setup.py**. 
 
 2. **For a release candidate:** the bot will not create a PR. It's still a good idea to manually create a test PR at [conda forge](https://github.com/conda-forge/trackpy-feedstock); this will cause the automated CI tests to check that the conda package will build smoothly. **Don't merge** your release candidate PR!
@@ -53,5 +55,3 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
     * push the docs repository
 
 1. Draft and publish the release on GitHub, linking to the whatsnew page in the docs (something like http://soft-matter.github.io/trackpy/v0.3.1/whatsnew.html)
-
-1. Follow the Zenodo link in the "Introduction" page of the documentation to check that the new version is present and has a unique DOI.
