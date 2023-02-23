@@ -53,5 +53,3 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
     * edit the redirect of the `stable` docs
     * edit `robots.txt` to keep old versions of the docs from appearing in search results
     * push the docs repository
-
-1. Draft and publish the release on GitHub, linking to the whatsnew page in the docs (something like http://soft-matter.github.io/trackpy/v0.3.1/whatsnew.html)
