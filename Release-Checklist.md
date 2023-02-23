@@ -30,13 +30,13 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 
 1. [Rebuild the docs](https://github.com/soft-matter/trackpy/wiki/Building-and-Uploading-the-Documentation) and upload to the soft-matter.github.io repository. Make these the [`dev` docs](http://soft-matter.github.io/trackpy/dev/).
 
+1. Follow the Zenodo link in the "Introduction" page of the documentation, or just check Zenodo's [GitHub status page](https://zenodo.org/account/settings/github/repository/soft-matter/trackpy) directly, to check that the new release (or release candidate) is present and has a unique DOI.
+
 1. Install [twine](https://github.com/pypa/twine) to register and upload the source distribution to PyPI. You need to be a maintainer or owner of trackpy on PyPI; you can ask an existing owner to add you.
 
 1. Register and upload the source distribution, compressed as zip and as tarball.
 
     `twine upload dist/<name of package>.tar.gz`
-
-1. Follow the Zenodo link in the "Introduction" page of the documentation, or just check Zenodo's [GitHub status page](https://zenodo.org/account/settings/github/repository/soft-matter/trackpy) directly, to check that the new release (or release candidate) is present and has a unique DOI.
 
 1. **For the actual release:** Wait for the regro-autotick-bot to file a PR at [conda forge](https://github.com/conda-forge/trackpy-feedstock) to update the conda recipe (it may take an hour or more). **Make sure the versions agree with setup.py**. 
 
