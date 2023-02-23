@@ -49,7 +49,9 @@ For several years, PIMS and trackpy have been pure Python packages, so building 
 
 1. Manually make some change on the [docs repository](https://github.com/soft-matter/soft-matter.github.io): 
     * force-pull the docs repository (`git fetch --all`, `git reset --hard origin/master` or `upstream/master`)
-    * copy over the `dev` docs (or locally-built docs for this release) to a new version folder (e.g. `v0.3.1`)
-    * edit the redirect of the `stable` docs
+    * copy over the `dev` docs (or locally-built docs for this release) to a new version folder (e.g. `trackpy/v0.3.1`)
+    * edit the redirect of the `stable` docs in `trackpy/stable/index.html`
     * edit `robots.txt` to keep old versions of the docs from appearing in search results
-    * push the docs repository
+    * Commit and push the docs repository
+    * It may take several minutes for the new docs to appear at http://soft-matter.github.io/trackpy/
+
